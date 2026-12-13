@@ -1,0 +1,6 @@
+{
+  "name": "ByMeVPN Promo Studio",
+  "description": "Готовый промо-ролик ByMeVPN (119 ₽, @ByMeVPNbot) на хромакее с предпросмотром, сравнением До/После и экспортом MP4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
